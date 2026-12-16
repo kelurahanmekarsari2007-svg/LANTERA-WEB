@@ -19,6 +19,7 @@ Aplikasi web resmi **LANTERA (Layanan Terpadu Kelurahan Mekarsari, Kota Banjar)*
 
 2. **Cloudflare Pages / Vercel / Netlify (Gratis + Auto-Deploy dari GitHub)**
    - Hubungkan repositori GitHub ini ke Cloudflare Pages, Vercel, atau Netlify.
+   - Install command: `npm install --legacy-peer-deps` (sudah otomatis lewat `.npmrc` dan `vercel.json` — pastikan di pengaturan proyek Vercel bagian *Install Command* tidak dikosongkan / tidak dimatikan).
    - Build command: `npm run build`
    - Output directory: `dist`
    - Anda bisa memilih subdomain gratis yang mudah diingat warga, misalnya `https://lantera-mekarsari.pages.dev` atau `https://lantera-mekarsari.vercel.app`.
