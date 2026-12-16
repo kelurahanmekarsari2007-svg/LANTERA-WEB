@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LANTERA Mekarsari — Layanan Terpadu Kelurahan Mekarsari</title>
+    <meta
+      name="description"
+      content="Portal Pelayanan Terpadu Kelurahan Mekarsari Kota Banjar untuk pengajuan surat resmi, pengaduan warga, cek piutang PBB, dan informasi kelurahan."
+    />
+    <meta
+      name="keywords"
+      content="LANTERA Mekarsari, Kelurahan Mekarsari, Kota Banjar, Pelayanan Surat Mekarsari, SKTM Mekarsari, Surat Domisili Banjar, Piutang PBB Mekarsari, Pengaduan Warga Banjar"
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="LANTERA Kelurahan Mekarsari" />
+    <meta property="og:title" content="LANTERA Mekarsari — Layanan Terpadu Kelurahan Mekarsari" />
+    <meta
+      property="og:description"
+      content="Portal Pelayanan Terpadu Kelurahan Mekarsari Kota Banjar untuk pengajuan surat resmi, pengaduan warga, cek piutang PBB, dan informasi kelurahan."
+    />
+    <meta property="og:image" content="/images/kantor-mekarsari.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LANTERA Mekarsari — Layanan Terpadu Kelurahan Mekarsari" />
+    <meta
+      name="twitter:description"
+      content="Portal Pelayanan Terpadu Kelurahan Mekarsari Kota Banjar untuk pengajuan surat resmi, pengaduan warga, cek piutang PBB, dan informasi kelurahan."
+    />
+    <meta name="twitter:image" content="/images/kantor-mekarsari.jpg" />
+
+    <link rel="icon" type="image/png" href="/images/logo-kota-banjar.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        var canonicalUrl = window.location.origin + window.location.pathname;
+        var canonical = document.createElement('link');
+        canonical.rel = 'canonical';
+        canonical.href = canonicalUrl;
+        document.head.appendChild(canonical);
+        var ogUrl = document.createElement('meta');
+        ogUrl.setAttribute('property', 'og:url');
+        ogUrl.content = canonicalUrl;
+        document.head.appendChild(ogUrl);
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "GovernmentOrganization",
+            "name": "Kelurahan Mekarsari — Pemerintah Kota Banjar",
+            "alternateName": "LANTERA Mekarsari",
+            "description": "Portal Pelayanan Terpadu Kelurahan Mekarsari Kecamatan Banjar Kota Banjar untuk layanan surat keterangan, pengaduan warga, dan informasi piutang PBB.",
+            "telephone": "(0265) 744323",
+            "email": "kelurahan.mekarsari2007@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jalan Tentara Pelajar No. 12",
+              "addressLocality": "Banjar",
+              "addressRegion": "Jawa Barat",
+              "postalCode": "46321",
+              "addressCountry": "ID"
+            },
+            "openingHours": "Mo-Fr 08:00-15:30"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "LANTERA Mekarsari",
+            "applicationCategory": "GovernmentService",
+            "operatingSystem": "All",
+            "inLanguage": "id-ID",
+            "description": "Aplikasi web layanan administrasi surat keterangan, pengaduan warga, dan cek piutang PBB Kelurahan Mekarsari Kota Banjar.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "IDR"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F6F9F7] text-[#151E1A] dark:bg-[#0E1512] dark:text-[#E0E4E0] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

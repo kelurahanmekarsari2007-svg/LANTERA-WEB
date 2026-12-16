@@ -1,0 +1,6 @@
+{
+  "name": "LANTERA Mekarsari",
+  "description": "Aplikasi Pelayanan Terpadu Kelurahan Mekarsari Kota Banjar untuk pengajuan surat, pengaduan warga, informasi piutang PBB, dan berita kelurahan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
